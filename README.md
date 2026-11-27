@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com/?color=16213e&size=25&center=true&vCenter=true&width=1000&lines=Engenheiro+de+Software;Entusiasta+Linux;Especialista+JavaScript+%26+TypeScript" />
 
-<a href="https://joseeduardomartins.github.io/portfolio/" target="_blank">
+<a href="https://portfolio-jose-eduardo-martins.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-joseeduardomartins.github.io-1a1a2e?style=for-the-badge&logo=globe&logoColor=white" />
 </a>
 
